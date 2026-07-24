@@ -24,3 +24,21 @@ Search fields are matched with a prioritized selector list (see `src/content.js`
 2. Enable **Developer mode** (top right).
 3. Click **Load unpacked** and select this folder.
 4. Visit any site and press `/`.
+
+
+## Roadmap
+
+- [ ] Firefox support
+- [ ] Shadow DOM piercing (opt-in)
+- [ ] Custom keyboard shortcut
+- [ ] iframe support (opt-in)
+
+
+## FAQ
+
+**Why doesn't it work on Reddit's search box?**
+It's inside a closed shadow DOM — content scripts can't pierce it by design.
+
+**Does this extension track anything?**
+No analytics, no network requests, no stored data.
+
