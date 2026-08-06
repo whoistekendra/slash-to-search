@@ -42,3 +42,5 @@ It's inside a closed shadow DOM — content scripts can't pierce it by design.
 **Does this extension track anything?**
 No analytics, no network requests, no stored data.
 
+Slash to Search is a Chrome extension (Manifest V3) that lets you press "/" to instantly focus the search field on almost any website, just like GitHub, npm, MDN, Reddit, and YouTube already do — but everywhere else too. A lightweight content script listens for the "/" key, finds the most likely search input on the page using a prioritized selector list, and focuses it, while staying non-destructive by deferring to the site's own "/" handling when it exists, never blocking the key from typing, and ignoring keystrokes while you're already inside an input, textarea, select, or contenteditable field. It currently doesn't reach into closed shadow DOM (like Reddit's search box) or into iframes, and future plans include Firefox support, opt-in shadow DOM piercing, a custom keyboard shortcut, and opt-in iframe support.
+
